@@ -1,0 +1,228 @@
+header {
+    background-color: #101820;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease-in-out;
+  }
+  
+  header .container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+  
+  .logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+  }
+  
+  .logo img:hover {
+    transform: rotate(5deg) scale(1.05);
+  }
+  
+  .logo h3 {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 800;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .nav ul li a {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    position: relative;
+    transition: color 0.3s ease;
+  }
+  
+  .nav ul li a::after {
+    content: '';
+    width: 0%;
+    height: 2px;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    background-color: #00c896;
+    transition: width 0.3s ease;
+  }
+  
+  .nav ul li a:hover {
+    color: #00c896;
+  }
+  
+  .nav ul li a:hover::after {
+    width: 100%;
+  }
+  
+  .button {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+  
+  .button h4 {
+    color: #fff;
+    font-size: 16px;
+  }
+  
+  .button h4 span {
+    background-color: #00c896;
+    color: #fff;
+    border-radius: 50%;
+    padding: 4px 10px;
+    margin-right: 6px;
+    font-weight: 600;
+  }
+  
+  .btn1 {
+    background-color: #00c896;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .btn1:hover {
+    background-color: #00b18a;
+    transform: scale(1.05);
+  }
+  
+  .toggle {
+    display: none;
+  }
+  
+  .toggle button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+  }
+  
+  /* --------- RESPONSIVE MEDIA QUERIES ---------- */
+  
+  @media (max-width: 1080px) {
+    header {
+      padding: 10px 0;
+    }
+  
+    header .logo {
+      margin-top: 15px;
+    }
+  
+    header .nav .flex {
+      display: none;
+    }
+  
+    header .toggle {
+      display: block;
+      margin-top: 20px;
+    }
+  
+    header .toggle button {
+      padding: 10px 15px;
+      font-size: 25px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #328E6E;
+    }
+  
+    header .small {
+      position: absolute;
+      top: 10vh;
+      left: 0;
+      width: 100%;
+      background-color: #328E6E;
+      padding: 25px 20px;
+      display: flex;
+      flex-direction: column;
+      animation: slideDown 0.4s ease forwards;
+      z-index: 998;
+    }
+  
+    header li a {
+      color: #fff;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+  
+    header li a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+  
+    header .button {
+      display: none;
+    }
+  }
+  
+  /* Medium Screens */
+  @media (max-width: 1250px) {
+    header .container {
+      margin-top: 10px;
+    }
+  
+    header img {
+      width: 36px;
+      height: 36px;
+    }
+  
+    header .logo h3 {
+      font-size: 20px;
+    }
+    header h4 {
+      font-size: 14px;
+      margin-right: 15px;
+    }
+    header .nav {
+      margin-right: 20px;
+    }
+  
+    header .btn1 {
+      font-size: 12px;
+      padding: 8px 10px;
+    }
+  }
+  
+  /* ANIMATION */
+  @keyframes slideDown {
+    0% {
+      opacity: 0;
+      transform: translateY(-30px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0px);
+    }
+  }
+  

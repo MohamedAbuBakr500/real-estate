@@ -1,0 +1,231 @@
+/* Footer Top Contact Section */
+.footerContact {
+    background: linear-gradient(135deg, #27ae60, #219150);
+    padding: 60px 20px;
+    text-align: center;
+    animation: fadeInDown 1s ease forwards;
+  }
+  
+  .footerContact .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .send.flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .send .text h1 {
+    font-size: 36px;
+    color: #fff;
+    font-weight: 800;
+    margin-bottom: 10px;
+  }
+  
+  .send .text p {
+    font-size: 18px;
+    color: #ecf0f1;
+  }
+  
+  .btn5 {
+    background: #ffffff;
+    color: #27ae60;
+    padding: 14px 36px;
+    font-weight: 700;
+    border-radius: 50px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+  }
+  
+  .btn5:hover {
+    background: #27ae60;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    box-shadow: 0 8px 20px rgba(39, 174, 96, 0.5);
+  }
+  
+  /* Main Footer */
+  footer {
+    background: #0d1b2a;
+    padding: 80px 20px 40px 20px;
+    position: relative;
+    z-index: 1;
+  }
+  
+  footer .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 6fr 2fr 2fr 2fr;
+    gap: 100px;
+  }
+  
+  /* Footer Box (Logo and Sections) */
+  footer .box {
+    animation: fadeInUp 1.2s ease forwards;
+  }
+  footer .logo{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  footer .logo img {
+    width: 150px;
+    margin-bottom: 20px;
+  }
+  
+  footer .logo h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 15px;
+  }
+  
+  footer .logo p {
+    font-size: 16px;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+  }
+  
+  /* Subscribe Input */
+  .input.flex {
+    display: flex;
+    background: #fff;
+    border-radius: 50px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  .input input {
+    flex: 1;
+    padding: 14px 35px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+  }
+  
+  .input button {
+    background: #27ae60;
+    color: #fff;
+    padding: 15px 20px;
+    border-radius: 0px 50px 50px 0;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .input button:hover {
+    background: #219150;
+  }
+  
+  /* Footer Section Titles */
+  footer h3 {
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+  
+  /* Footer Links */
+  footer ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  footer li {
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: #cbd5e1;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  footer li:hover {
+    color: #27ae60;
+    text-decoration: underline;
+  }
+  
+  /* Footer Legal Bottom */
+  .legal {
+    text-align: center;
+    font-size: 15px;
+    font-weight: 500;
+    color: #7f8c8d;
+    margin-top: 5px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  /* Animations */
+  @keyframes fadeInDown {
+    0% {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes fadeInUp {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive Adjustments */
+@media (max-width: 1024px) {
+    footer .container {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+    }
+  
+    footer .box:nth-child(4) {
+      display: none;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    footer .container {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+  
+    footer .box:nth-child(3),
+    footer .box:nth-child(4) {
+      display: none;
+    }
+  
+    .send.flex {
+      flex-direction: column;
+      text-align: center;
+      gap: 20px;
+    }
+  
+    .input.flex {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  
+    .input input,
+    .input button {
+      width: 100%;
+      border-radius: 0;
+    }
+  
+    .input button {
+      border-radius: 0 0 20px 20px;
+    }
+  }
+  

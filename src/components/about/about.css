@@ -1,0 +1,116 @@
+
+  .about {
+    background-color: #f9f9f9;
+  }
+  
+  .about-grid {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 30px auto;
+    gap: 30px;
+    align-items: center;
+  }
+  
+  .about-text {
+    flex: 1 1 50%;
+    color: #333;
+    text-align: justify;
+  }
+  
+  .about-text p {
+    line-height: 1.7;
+    margin-bottom: 1rem;
+  }
+  
+  .about-image {
+    flex: 1 1 45%;
+  }
+  
+  .about-image img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  }
+  
+  .btn2 {
+    background-color: darkgreen;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .btn2:hover {
+    background-color: chartreuse;
+  }
+  
+  @media screen and (max-width: 1024px) {
+    .about-grid {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .about-text {
+      padding: 0 1rem;
+    }
+    .about .heading h1{
+        font-size: 20px;
+    }
+    .about .heading p{
+        font-size: 12px;
+    }
+    .about .about-text p{
+        font-size: 12px;
+    }
+    .about .btn2 {
+      margin-top: 1rem;
+      padding: 15px;
+      font-size: 15px;
+    }
+  }
+  
+  @media screen and (max-width: 600px) {
+    .about-text h2 {
+      font-size: 2rem;
+    }
+  
+    .about-text p {
+      font-size: 0.95rem;
+    }
+  
+    .btn2 {
+      width: 100%;
+      padding: 1rem;
+      font-size: 1.1rem;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .back-section {
+      height: 60vh;
+    }
+  
+    .back-content h1 {
+      font-size: 2.2rem;
+    }
+  
+    .back-content span {
+      font-size: 1rem;
+    }
+  }
+  
+  @media screen and (max-width: 480px) {
+    .back-section {
+      height: 50vh;
+    }
+  
+    .back-content h1 {
+      font-size: 1.8rem;
+    }
+  
+    .back-content span {
+      font-size: 0.9rem;
+    }
+  }
